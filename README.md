@@ -1,5 +1,7 @@
 # FilterFormer Demo
 
+![FilterFormer Model](https://raw.githubusercontent.com/AnastasisKratsios/Filterformer_Demo/main/Plots/Model.png)
+
 This repository contains a small PyTorch demo inspired by the paper
 
 > Horvath, B., Kratsios, A., Limmer, Y., Yang, X.  
