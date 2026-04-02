@@ -7,10 +7,10 @@
 \toprule
 Model & $\mathrm{MSE}_{\mu}$ ($\pm 1$ std) & $\mathrm{MSE}_{\Sigma}$ ($\pm 1$ std) & $W_2$ ($\pm 1$ std) & Training Time (s) \\
 \midrule
-\rowcolor[HTML]{E5EFE5} FilterFormer & 0.000002 $\pm$ 0.000001 & 0.000002 $\pm$ 0.000002 & 0.001579 $\pm$ 0.000245 & 85.68 \\
-\rowcolor[HTML]{EAECE5} Particle Filter (PF-likelihood MLE) & 0.000258 $\pm$ 0.000357 & 0.001285 $\pm$ 0.000862 & 0.022266 $\pm$ 0.009722 & 0.11 \\
-\rowcolor[HTML]{EEE8E5} Ensemble KF (exact-law ensemble) & 0.003874 $\pm$ 0.000263 & 0.007501 $\pm$ 0.000601 & 0.066829 $\pm$ 0.001911 & 0.01 \\
-\rowcolor[HTML]{F3E5E5} Kalman Filter (EM surrogate) & 0.147604 $\pm$ 0.132593 & 0.999272 $\pm$ 0.003583 & 1.058751 $\pm$ 0.059845 & 0.10 \\
+\rowcolor[HTML]{E5EFE5} FilterFormer & 0.000003 $\pm$ 0.000003 & 0.000005 $\pm$ 0.000007 & 0.001682 $\pm$ 0.000906 & 59.27 \\
+\rowcolor[HTML]{EAECE5} Particle Filter (PF-likelihood MLE) & 0.000258 $\pm$ 0.000357 & 0.001286 $\pm$ 0.000861 & 0.022266 $\pm$ 0.009723 & 0.05 \\
+\rowcolor[HTML]{EEE8E5} Ensemble KF (exact-law ensemble) & 0.004106 $\pm$ 0.000533 & 0.007362 $\pm$ 0.000596 & 0.067850 $\pm$ 0.002514 & 0.01 \\
+\rowcolor[HTML]{F3E5E5} Kalman Filter (EM surrogate) & 0.116951 $\pm$ 0.163857 & 1.000140 $\pm$ 0.003490 & 1.040089 $\pm$ 0.071842 & 0.04 \\
 \bottomrule
 \end{tabular}
 \end{adjustbox}

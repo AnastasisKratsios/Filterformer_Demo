@@ -1,0 +1,19 @@
+\begin{table}[ht!]
+\centering
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{8pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{>{\raggedright\arraybackslash}p{5.2cm}cccc}
+\toprule
+Model & $\mathrm{MSE}_{\mu}$ ($\pm 1$ std) & $\mathrm{MSE}_{\Sigma}$ ($\pm 1$ std) & $W_2$ ($\pm 1$ std) & Training Time (s) \\
+\midrule
+\rowcolor[HTML]{E5EFE5} FilterFormer & 0.000149 $\pm$ 0.000170 & 0.000521 $\pm$ 0.000698 & 0.012850 $\pm$ 0.005935 & 96.95 \\
+\rowcolor[HTML]{EAECE5} Particle Filter (PF-likelihood MLE) & 0.000243 $\pm$ 0.000326 & 0.001085 $\pm$ 0.000814 & 0.020885 $\pm$ 0.009084 & 0.15 \\
+\rowcolor[HTML]{EEE8E5} Ensemble KF (exact-law ensemble) & 0.003874 $\pm$ 0.000271 & 0.007605 $\pm$ 0.000624 & 0.066757 $\pm$ 0.001952 & 0.02 \\
+\rowcolor[HTML]{F3E5E5} Kalman Filter (EM surrogate) & 0.100474 $\pm$ 0.104502 & 1.000083 $\pm$ 0.031169 & 1.037505 $\pm$ 0.046685 & 0.08 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Test-set summary across all models, ordered by increasing $W_2$.}
+\label{tab:sorted_model_summary_w2}
+\end{table}
