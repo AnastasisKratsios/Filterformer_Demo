@@ -1,6 +1,6 @@
 # FilterFormer Demo
 
-![FilterFormer Model](https://raw.githubusercontent.com/AnastasisKratsios/Filterformer_Demo/main/Plots/Model.png)
+![FilterFormer Model](https://github.com/AnastasisKratsios/Filterformer_Demo/blob/main/Plots/Model.png)
 
 This repository contains a small PyTorch demo inspired by the paper
 
