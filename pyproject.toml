@@ -1,0 +1,13 @@
+[project]
+name = "filterformer-demo"
+version = "0.1.0"
+description = "A small PyTorch FilterFormer demo"
+requires-python = ">=3.9"
+dependencies = [
+    "ipykernel",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "torch",
+]
